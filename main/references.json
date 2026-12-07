@@ -37,9 +37,9 @@
     "branch" : "main",
     "commit" : 
     {
-      "date" : "2026-11-02 10:31:56 +0400",
-      "hash" : "c5347bbd39203d68d7b0e3ffb83ced3e3b4b9109",
-      "title" : "Bump the github-actions group with 10 updates (#5353)"
+      "date" : "2026-12-02 06:46:38 +0000",
+      "hash" : "90afd7d87cb348c16094cc24493971324be928a0",
+      "title" : "Speed up Hypercorn test server shutdown (#5389)"
     }
   },
   "type" : "branch",
