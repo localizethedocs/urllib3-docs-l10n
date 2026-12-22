@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: urllib3 2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-02 18:51+0000\n"
+"POT-Creation-Date: 2026-12-21 18:40+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -320,7 +320,10 @@ msgid ""
 "random.uniform(0, {backoff jitter})  seconds. For example, if the "
 "backoff_factor is 0.1, then :func:`Retry.sleep` will sleep for [0.0s, 0.2s, "
 "0.4s, 0.8s, ...] between retries. No backoff will ever be longer than "
-"`backoff_max`.  By default, backoff is disabled (factor set to 0)."
+"`backoff_max`.  By default, backoff is disabled (factor set to 0). In "
+"production services, setting a non-zero factor (e.g. 0.5 to 1.0) along with "
+"`backoff_jitter` is recommended to prevent overloading servers with "
+"immediate retries."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.13/site-packages/urllib3/util/retry.py:docstring
@@ -356,32 +359,35 @@ msgstr ""
 
 #: ../../../../../../.conda/lib/python3.13/site-packages/urllib3/util/retry.py:docstring
 #: of urllib3.util.retry.Retry:117
-msgid "By default, backoff is disabled (factor set to 0)."
+msgid ""
+"By default, backoff is disabled (factor set to 0). In production services, "
+"setting a non-zero factor (e.g. 0.5 to 1.0) along with `backoff_jitter` is "
+"recommended to prevent overloading servers with immediate retries."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.13/site-packages/urllib3/util/retry.py:docstring
-#: of urllib3.util.retry.Retry:119
+#: of urllib3.util.retry.Retry:121
 msgid ""
 "The maximum backoff time (in seconds) between retry attempts. This value "
 "caps the computed backoff from `backoff_factor`."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.13/site-packages/urllib3/util/retry.py:docstring
-#: of urllib3.util.retry.Retry:123
+#: of urllib3.util.retry.Retry:125
 msgid ""
 "Random jitter amount (in seconds) added to the computed backoff. Jitter is "
 "sampled uniformly from `0` to `backoff_jitter`."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.13/site-packages/urllib3/util/retry.py:docstring
-#: of urllib3.util.retry.Retry:127
+#: of urllib3.util.retry.Retry:129
 msgid ""
 "Whether, if the number of redirects is exhausted, to raise a MaxRetryError, "
 "or to return a response with a response code in the 3xx range."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.13/site-packages/urllib3/util/retry.py:docstring
-#: of urllib3.util.retry.Retry:131
+#: of urllib3.util.retry.Retry:133
 msgid ""
 "Similar meaning to ``raise_on_redirect``: whether we should raise an "
 "exception, or return a response, if status falls in ``status_forcelist`` "
@@ -389,7 +395,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.13/site-packages/urllib3/util/retry.py:docstring
-#: of urllib3.util.retry.Retry:136
+#: of urllib3.util.retry.Retry:138
 msgid ""
 "The history of the request encountered during each call "
 "to :meth:`~Retry.increment`. The list is in the order the requests occurred. "
@@ -397,21 +403,21 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.13/site-packages/urllib3/util/retry.py:docstring
-#: of urllib3.util.retry.Retry:140
+#: of urllib3.util.retry.Retry:142
 msgid ""
 "Whether to respect Retry-After header on status codes defined "
 "as :attr:`Retry.RETRY_AFTER_STATUS_CODES` or not."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.13/site-packages/urllib3/util/retry.py:docstring
-#: of urllib3.util.retry.Retry:144
+#: of urllib3.util.retry.Retry:146
 msgid ""
 "Sequence of headers to remove from the request when a response indicating a "
 "redirect is returned before firing off the redirected request."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.13/site-packages/urllib3/util/retry.py:docstring
-#: of urllib3.util.retry.Retry:149
+#: of urllib3.util.retry.Retry:151
 msgid ""
 "Number of seconds to allow as the maximum for Retry-After headers. Defaults "
 "to :attr:`Retry.DEFAULT_RETRY_AFTER_MAX`. Any Retry-After headers larger "
