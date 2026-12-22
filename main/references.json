@@ -37,9 +37,9 @@
     "branch" : "main",
     "commit" : 
     {
-      "date" : "2026-11-02 10:31:56 +0400",
-      "hash" : "c5347bbd39203d68d7b0e3ffb83ced3e3b4b9109",
-      "title" : "Bump the github-actions group with 10 updates (#5353)"
+      "date" : "2026-12-15 08:46:43 +0200",
+      "hash" : "2cb4be9effbdb919d95b20b7142d71826f5d103b",
+      "title" : "Release 2.8.1"
     }
   },
   "type" : "branch",
