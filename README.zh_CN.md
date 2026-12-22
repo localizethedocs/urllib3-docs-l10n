@@ -35,7 +35,10 @@
 
 <h2 id="introduction"><a href="#table-of-contents">介绍</a></h2>
 
-<div align="center"><a href="https://localizethedocs.zulipchat.com" title="Zulip Chat" target="_blank">
+<div align="center"><a href="https://discourse.localizethedocs.org" title="Discourse Forum" target="_blank">
+  <img alt="Discourse Forum" src="https://img.shields.io/badge/Discourse-Forum-blue.svg?logo=discourse&style=flat&logoColor=white" />
+</a>
+<a href="https://localizethedocs.zulipchat.com" title="Zulip Chat" target="_blank">
   <img alt="Zulip Chat" src="https://img.shields.io/badge/Zulip-Chat-blue.svg?logo=zulip&style=flat&logoColor=white" />
 </a>
 <a href="https://github.com/localizethedocs/urllib3-docs-l10n/stargazers" title="GitHub Stars" target="_blank">
@@ -66,7 +69,7 @@
 
 <p></p>
 
-The goal of this project is to translate The Urllib3 Documentation into multiple languages. 翻译是通过 Crowdin 平台进行贡献，并自动与 GitHub 仓库进行同步，且可以在 GitHub Pages 进行预览。
+The goal of this project is to translate _The Urllib3 Documentation_ into multiple languages. 翻译是通过 Crowdin 平台进行贡献，并自动与 GitHub 仓库进行同步，且可以在 GitHub Pages 进行预览。
 
 > [!NOTE]
 > 翻译为<strong>非官方</strong>且<strong>由社区驱动的</strong>。 If you find any inaccuracies, always refer to the <a href="https://urllib3.readthedocs.io">official documentation</a> or the <a href="https://github.com/urllib3/urllib3">source repository</a> of the upstream project for the most reliable information.
