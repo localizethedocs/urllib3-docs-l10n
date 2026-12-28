@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: urllib3 main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-02 18:00+0000\n"
+"POT-Creation-Date: 2026-12-28 18:32+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -78,7 +78,7 @@ msgstr ""
 #: ../../../../../../.conda/lib/python3.13/site-packages/urllib3/response.py:docstring
 #: of urllib3.response.BaseHTTPResponse.json:3
 msgid ""
-"The body of the HTTP response must be encoded using UTF-8, as per `RFC 8529 "
+"The body of the HTTP response must be encoded using UTF-8, as per `RFC 8259 "
 "Section 8.1 <https://www.rfc-editor.org/rfc/rfc8259#section-8.1>`_."
 msgstr ""
 
